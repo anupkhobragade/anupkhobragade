@@ -6,7 +6,7 @@
 ## 👨‍💻 About Me
 
 - 🔭 Currently working as **Principal QA Engineer at Harman Connected Services**
-- 🧪 13+ years in **Software Testing & Quality Engineering**
+- 🧪 14+ years in **Software Testing & Quality Engineering**
 - ⚡ Expert in **Automation, API Testing, Performance Testing & Test Strategy**
 - 🚀 Built **BhashaAI – Bharat ka Apna ChatGPT**
 - 🧠 Passionate about **AI in Testing & Scalable Automation Frameworks**
